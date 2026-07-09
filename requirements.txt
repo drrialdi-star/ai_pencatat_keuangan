@@ -1,0 +1,7 @@
+streamlit
+google-genai
+pandas
+plotly
+python-dotenv
+psycopg2-binary
+SQLAlchemy
