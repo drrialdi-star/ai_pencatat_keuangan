@@ -510,8 +510,7 @@ with tab_charts:
                 )
                 fig_pie.update_layout(
                     paper_bgcolor="rgba(0,0,0,0)",
-                    plot_bgcolor="rgba(0,0,0,0)",
-                    font_color="inherit"
+                    plot_bgcolor="rgba(0,0,0,0)"
                 )
                 st.plotly_chart(fig_pie, use_container_width=True)
             else:
@@ -552,7 +551,6 @@ with tab_charts:
                 title="Tren Arus Kas Harian (Pemasukan vs Pengeluaran)",
                 paper_bgcolor="rgba(0,0,0,0)",
                 plot_bgcolor="rgba(0,0,0,0)",
-                font_color="inherit",
                 xaxis=dict(type='category') # Agar tanggal urut dan rapi
             )
             st.plotly_chart(fig_bar, use_container_width=True)
